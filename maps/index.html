@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경남 분만 절벽, 데이터로 잇다 — 인터랙티브 지도</title>
+<style>
+  :root { --key:#0F6E5C; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"맑은 고딕","Malgun Gothic",sans-serif;
+         background:#f5f7f6; color:#222; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  header { text-align:center; padding:28px 0 8px; }
+  header h1 { color:var(--key); font-size:24px; margin:0 0 6px; }
+  header p { color:#666; font-size:14px; margin:0; line-height:1.5; }
+  .badge { display:inline-block; margin-top:12px; padding:4px 12px; border-radius:999px;
+           background:var(--key); color:#fff; font-size:12px; font-weight:700; }
+  .card { display:block; text-decoration:none; color:inherit; background:#fff;
+          border:1px solid #e3e8e6; border-radius:14px; padding:22px 24px; margin:16px 0;
+          box-shadow:0 1px 3px rgba(0,0,0,.04); transition:transform .12s, box-shadow .12s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(15,110,92,.12); }
+  .card h2 { color:var(--key); font-size:18px; margin:0 0 6px; }
+  .card p { color:#555; font-size:14px; margin:0; line-height:1.55; }
+  .card .go { display:inline-block; margin-top:12px; color:var(--key); font-weight:700; font-size:14px; }
+  footer { text-align:center; color:#999; font-size:12px; margin-top:28px; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>경남 분만 절벽, 데이터로 잇다</h1>
+      <p>분만취약지 의료 접근성 사각지대 분석과<br>'찾아가는 산부인과' 거점 최적화 — 의령군 파일럿</p>
+      <span class="badge">2026 경상남도 빅데이터 활용 공모전 1부문</span>
+    </header>
+
+    <a class="card" href="interactive_map.html">
+      <h2>① 경남 분만의료 접근성 지도</h2>
+      <p>경남 18개 시군 분만 가능 의료기관·등시간선·2SFCA 접근성·MCLP 순회거점·산후조리원·DRT 노선을 한 화면에서 탐색합니다.</p>
+      <span class="go">지도 열기 →</span>
+    </a>
+
+    <a class="card" href="uiryeong_pilot.html">
+      <h2>② 의령군 파일럿 지도</h2>
+      <p>2026년 신규 선정 의령군의 13개 읍·면별 분만의료 접근시간과 순회거점·산후조리원·DRT 제안 입지를 상세히 확인합니다.</p>
+      <span class="go">지도 열기 →</span>
+    </a>
+
+    <footer>
+      공공데이터만으로 수행 · 재현 가능성 우선<br>
+      데이터: HIRA · KOSIS · 행정안전부 · 통계청 · 소방청 · 카카오 모빌리티 API
+    </footer>
+  </div>
+</body>
+</html>
